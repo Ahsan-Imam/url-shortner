@@ -1,0 +1,15 @@
+body{
+    background-color: rgb(221, 217, 213);
+}
+.nav{
+    display: flex;
+    padding: 15px;
+    gap: 20px;
+    justify-content: space-between;
+    list-style: none;
+}
+.search_bar{
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
